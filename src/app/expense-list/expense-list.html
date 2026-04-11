@@ -1,0 +1,6 @@
+<h2>Expenses</h2>
+<div>
+@for (exp of expenses(); track exp.id) {
+    <app-expense-item [expense]="exp"></app-expense-item>
+  }
+</div>

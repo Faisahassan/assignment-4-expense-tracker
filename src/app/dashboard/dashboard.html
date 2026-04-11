@@ -1,0 +1,35 @@
+<div class="container mt-4">
+    <h2 class="text-center mb-4">Dashboard</h2>
+  
+    <div class="row g-3">
+  
+      <div class="col-md-6">
+        <div class="card p-3 border-primary text-center">
+          <h5>Total Expenses</h5>
+          <h3 class="text-primary">${{ total() }}</h3>
+        </div>
+      </div>
+  
+      <div class="col-md-6">
+        <div class="card p-3 border-success text-center">
+          <h5>Number of Expenses</h5>
+          <h3 class="text-success">{{ count() }}</h3>
+        </div>
+      </div>
+  
+      <div class="col-md-6">
+        <div class="card p-3 border-success text-center">
+          <h5>Highest Expense</h5>
+          <h3 class="text-success">${{ highest() }}</h3>
+        </div>
+      </div>
+  
+      <div class="col-md-6">
+        <div class="card p-3 border-success text-center">
+          <h5>Average Expense per Transaction</h5>
+          <h3 class="text-success">${{ average() }}</h3>
+        </div>
+      </div>
+  
+    </div>
+  </div>
